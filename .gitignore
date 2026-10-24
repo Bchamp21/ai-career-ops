@@ -1,0 +1,36 @@
+# Personal profile docs — keep private, do not commit
+docs/resume.md
+docs/preferences.md
+docs/projects.md
+docs/linkedin.md
+docs/data/
+docs/dashboard.html
+outputs/portfolio-review/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Env
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+logs/

@@ -1,0 +1,18 @@
+title: Bhuvan Chandra Sarakam | Data & AI Engineer
+description: Enterprise data platforms, AI agents and applied machine learning
+url: "https://bchamp21.github.io"
+baseurl: "/ai-career-ops"
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+exclude:
+  - dashboard.html
+  - data
+  - resume.md
+  - preferences.md
+  - projects.md
+  - linkedin.md
+  - automation
+  - job-leads-2026-05-31.md
