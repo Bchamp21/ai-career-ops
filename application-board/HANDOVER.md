@@ -6,7 +6,7 @@ A Trello kanban board kept current by a scheduled task that reads Gmail and a Go
 ## Where things live
 - Board: https://trello.com/b/jg6lp94Z/job-applications-board
 - Instructions the sweep follows: `RUNBOOK.md`. Replies: `REPLY_TEMPLATES.md`. Lists: `README.md`.
-- Schedule: Claude scheduled task "Application board sweep", Mon-Fri 9:00, 12:00, 15:00, 18:00 America/New_York. Edit or pause it in Claude's scheduled-task settings.
+- Schedule: Claude scheduled task "Application board sweep", Mon-Fri 8:36, 11:36, 14:36, 17:36 America/New_York. Edit or pause it in Claude's scheduled-task settings.
 - Sibling automations (do not duplicate): inbox monitor every 2h (drafts only), career trainer daily, job autopilot on the Hostinger VPS.
 
 ## Common changes

@@ -3,7 +3,7 @@
 Tracks every job application and recruiter email on a Trello board, 4 times a day.
 
 - Board: https://trello.com/b/jg6lp94Z/job-applications-board (private)
-- Runs: Mon-Fri at 9:00, 12:00, 15:00, 18:00 America/New_York (Claude scheduled task "Application board sweep")
+- Runs: Mon-Fri at 8:36, 11:36, 14:36, 17:36 America/New_York (just before 9, noon, 3, 6 ET) (Claude scheduled task "Application board sweep")
 - Mail checked: bchamp248@gmail.com and bhuvansarakam@gmail.com (Gmail connector)
 - Tracker of record for applications: Google Sheet "Bhuvan - Job Search Tracker 2026" (id 1nzEXfnZHLe3H5KG5X88ISvh_YUWNI4-8salaqvcNUAM)
 
